@@ -32,7 +32,7 @@ This is the initial state of the Highlighter which defaults to false.
 
 If you want your Ractive instance to be initialised with Data then set it to this attribute.
 
-- el `{String}`
+- element `{String}`
 
 The element that you want the Highlighter to append the HTML to, this will default to `body`.
 

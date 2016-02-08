@@ -36,6 +36,10 @@ If you want your Ractive instance to be initialised with Data then set it to thi
 
 The element that you want the Highlighter to append the HTML to, this will default to `body`.
 
+- Spinner `{String}`
+
+This is a string of HTML which you can use to replace the default provided 'loading spinner'.
+
 ## Dependencies
 
 - [Ractive](http://www.ractivejs.org/)

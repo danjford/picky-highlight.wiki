@@ -39,7 +39,3 @@ The element that you want the Highlighter to append the HTML to, this will defau
 - Spinner `{String}`
 
 This is a string of HTML which you can use to replace the default provided 'loading spinner'.
-
-## Dependencies
-
-- [Ractive](http://www.ractivejs.org/)
